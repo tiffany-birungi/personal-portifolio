@@ -1,0 +1,197 @@
+ /* General */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #212529 !important;
+}
+.navbar .nav-link {
+  color: #f8f9fa !important;
+  transition: color 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #0d6efd !important;
+}
+.navbar-brand {
+  color: #f8f9fa !important;
+  font-weight: bold;
+}
+
+
+/* Sections */
+.home-page section {
+    padding: 60px 0;
+    background: url('images/girl developer.jpg') no-repeat center center;
+    background-size: cover;
+    height: 100vh;
+}
+
+
+/* About page */
+h2, h3 {
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+blockquote {
+  border-left: 4px solid #0d6efd;
+  padding-left: 15px;
+  margin: 20px 0;
+  font-style: italic;
+  color: #444;
+}
+blockquote footer {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+ 
+.about-section .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+}
+
+.about-section .col-left {
+  width: 60%;
+  padding-right: 20px;
+}
+
+.about-section .col-right {
+  width: 35%;
+}
+
+.about-section img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+body {
+      background-color: #dce3e8; /* smoky light blue */
+    }
+
+   .html {
+  scroll-behavior: smooth;
+}
+
+
+    .project-card {
+      position: relative;
+      overflow: hidden;
+      border: none;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: scale(1.02);
+    }
+
+    .card-img-top {
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.85);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .project-card:hover .card-overlay {
+      opacity: 1;
+    }
+
+    .testimonials-btn {
+      margin: 40px auto 0;
+      display: block;
+      background-color: #000;
+      color: #fff;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .testimonials-section {
+      display: block;
+      background: #f9f9f9;
+      padding: 50px 15px;
+      max-height: 1000px ;
+      overflow: hidden; 
+      transition: 06s ease; 
+    }
+
+    .testimonial {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 5px solid #007bff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .testimonial img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 15px;
+    }
+
+    .testimonial .author {
+      font-weight: bold;
+    }
+
+    .testimonials-section :target {
+      display: block;
+      max-height: 1000px;
+    }
+
+    .testimonials-section.show {
+      display: block;
+      max-height: 1000px;
+    }
+
+
+    /* Custom dark green background */
+.bg-dark-green {
+  background-color: #050505;
+}
+
+/* Optional: Style for footer links on hover */
+.footer a:hover {
+  text-decoration: underline;
+  color: #00bcd4;
+}
+
+/* Optional: Adjust icon size */
+.footer .social-icons i {
+  font-size: 1.2rem;
+}
+
+
+ .logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%; /* Optional: Makes it circular */
+}
+
+
